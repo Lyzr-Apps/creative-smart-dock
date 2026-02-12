@@ -1,0 +1,113 @@
+{
+  "agent_name": "Repository Explorer Agent",
+  "agent_id": "698d82e73a7a3697b746d4fc",
+  "agent_purpose": "assistant",
+  "description": "Fetches and explores GitHub repository information sorted by most starred projects",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "summary": "string",
+      "data": {
+        "repositories": [
+          {
+            "repo_name": "string",
+            "description": "string",
+            "stars": "number",
+            "forks": "number",
+            "language": "string",
+            "last_updated": "string"
+          }
+        ],
+        "total_count": "number",
+        "query_type": "string"
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "summary": "Fetched information about 3 repositories.",
+      "data": {
+        "repositories": [
+          {
+            "repo_name": "awesome-project",
+            "description": "An awesome project that does amazing things.",
+            "stars": 1500,
+            "forks": 300,
+            "language": "JavaScript",
+            "last_updated": "2023-10-25T14:48:00Z"
+          },
+          {
+            "repo_name": "cool-library",
+            "description": "A library that offers cool features.",
+            "stars": 2500,
+            "forks": 420,
+            "language": "Python",
+            "last_updated": "2023-09-15T10:20:00Z"
+          },
+          {
+            "repo_name": "innovative-tool",
+            "description": "A tool that innovates in a new space.",
+            "stars": 980,
+            "forks": 110,
+            "language": "Go",
+            "last_updated": "2023-08-05T08:30:00Z"
+          }
+        ],
+        "total_count": 3,
+        "query_type": "repository_info"
+      }
+    },
+    "metadata": {
+      "agent_name": "Repository Explorer Agent",
+      "timestamp": "2023-10-29T12:00:00Z"
+    }
+  },
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "summary": "Fetched information about 3 repositories.",
+      "data": {
+        "repositories": [
+          {
+            "repo_name": "awesome-project",
+            "description": "An awesome project that does amazing things.",
+            "stars": 1500,
+            "forks": 300,
+            "language": "JavaScript",
+            "last_updated": "2023-10-25T14:48:00Z"
+          },
+          {
+            "repo_name": "cool-library",
+            "description": "A library that offers cool features.",
+            "stars": 2500,
+            "forks": 420,
+            "language": "Python",
+            "last_updated": "2023-09-15T10:20:00Z"
+          },
+          {
+            "repo_name": "innovative-tool",
+            "description": "A tool that innovates in a new space.",
+            "stars": 980,
+            "forks": 110,
+            "language": "Go",
+            "last_updated": "2023-08-05T08:30:00Z"
+          }
+        ],
+        "total_count": 3,
+        "query_type": "repository_info"
+      }
+    },
+    "metadata": {
+      "agent_name": "Repository Explorer Agent",
+      "timestamp": "2023-10-29T12:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-12T07:37:17.850987",
+  "test_message_used": "Hello, provide a sample response"
+}
